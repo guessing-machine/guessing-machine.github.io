@@ -11,9 +11,9 @@ title: Guessing Machine
 
 [Guessing-Machine (oaio)](https://guessing-machine.github.io/oaio/)
 
-[Guessing-Machine (fireworksr)](https://guessing-machine.github.io/fireworks/)
+[Guessing-Machine (fireworksr)](https://guessing-machine.github.io/fireworksr/)
 
-[Guessing-Machine (depsekr)](https://guessing-machine.github.io/depsek/)
+[Guessing-Machine (depsekr)](https://guessing-machine.github.io/depsekr/)
 
 [Guessing-Machine (chinfrp)](https://guessing-machine.github.io/chinfrp/)
 
