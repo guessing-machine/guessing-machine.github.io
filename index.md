@@ -9,15 +9,11 @@ title: Guessing Machine
   book "Cybernetics, or Control and Communication in the Animal and the Machine".
 </pre>
 
-[Guessing-Machine (meta)](https://guessing-machine.github.io/meta/)
+[Guessing-Machine (oaio)](https://guessing-machine.github.io/oaio/)
 
-[Guessing-Machine (openai)](https://guessing-machine.github.io/openai/)
+[Guessing-Machine (fireworksr)](https://guessing-machine.github.io/fireworks/)
 
-[Guessing-Machine (fireworks)](https://guessing-machine.github.io/fireworks/)
+[Guessing-Machine (depsekr)](https://guessing-machine.github.io/depsek/)
 
-[Guessing-Machine (depsek)](https://guessing-machine.github.io/depsek/)
-
-[Guessing-Machine (grok)](https://guessing-machine.github.io/grok/)
-
-[Guessing-Machine (gemini)](https://guessing-machine.github.io/gemini/)
+[Guessing-Machine (chinfrp)](https://guessing-machine.github.io/chinfrp/)
 
